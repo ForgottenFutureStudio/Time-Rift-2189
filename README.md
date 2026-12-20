@@ -12,6 +12,21 @@ Time Rift 2189 is an experimental futuristic racing game developed for the Atari
 
 The project explores what can be achieved on classic 68000 hardware through efficient programming, optimised wireframe rendering and minimal graphical overhead.
 
+## Screenshots
+
+Gameplay from the Atari ST development demo.
+
+### Wireframe racing
+<img width="1090" height="677" alt="TimeRift_Wireframe" src="https://github.com/user-attachments/assets/a5318798-5502-4971-8db0-1f1f780168d9" />
+
+### Banked corners and elevation changes
+<img width="1095" height="681" alt="TimeRift_Banked_Corners" src="https://github.com/user-attachments/assets/24a175ab-0ac4-484f-b1c9-b4d6cf8e3da8" />
+
+### Race progression and opponents
+<img width="1100" height="695" alt="TimeRift_Race_Progression" src="https://github.com/user-attachments/assets/822b0c8c-6a4e-4df5-a7c6-1508f9a0fdbc" />
+
+---
+
 ## Current features
 
 - Real-time 3D wireframe track rendering
